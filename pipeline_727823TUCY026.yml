@@ -1,0 +1,8 @@
+project_name: Metasploit Automation Script - 727823TUCY026
+stages:
+  - name: Setup Lab
+    script: python3 code/setup_lab.py
+  - name: Run Tool
+    script: python3 code/run_tool.py
+  - name: Analyze Results
+    script: python3 code/analyze_results.py
