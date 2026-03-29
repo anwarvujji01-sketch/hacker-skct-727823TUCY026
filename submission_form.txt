@@ -1,0 +1,7 @@
+Name: Mohamed Anwar Basha M
+Roll No: 727823TUCY026
+Project Name: Metasploit Automation Script
+Category: Tool Development & Demonstration
+GitHub URL: https://github.com/YOUR_GITHUB_USERNAME/hacker-skct-727823TUCY026
+Total Commits: 7
+Tools Used: Python, Metasploit Framework, VirtualBox, Metasploitable2
